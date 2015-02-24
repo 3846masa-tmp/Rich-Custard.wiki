@@ -7,6 +7,7 @@ Welcome to the Rich-Custard wiki!
   - 無論，用意した鍵も使えるように
 - HTTP,HTTPS(80,443)はnginxでプロキシする
 - nginxはPerlを咬ませられるので，それでプロキシ先を選定させる
+  - [Module ngx_http_perl_module](http://nginx.org/en/docs/http/ngx_http_perl_module.html)
 - サブドメイン管理 {container_name}.example.com でアクセスする
 
 ## メモ
